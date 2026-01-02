@@ -1,0 +1,12 @@
+STARTING LITE LATEST TESTS
+Testing gemini-flash-lite-latest...
+✅ gemini-flash-lite-latest SUCCESS: Test successful!
+
+How can I help you today? Are you looking to:
+
+* **Ask a question?**
+* **Have me generate some text?**
+* **Test my capabilities further?**
+* **Something else?**
+
+Let me know!

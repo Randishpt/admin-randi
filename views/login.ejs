@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Estetika Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['DM Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        sage: { 50: '#f4f7f5', 500: '#548270', 800: '#2d423a', 900: '#263731' },
+                        sand: { 100: '#f7f1e6', 500: '#c58e5a' }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-sage-50 min-h-screen flex items-center justify-center p-4">
+
+    <div class="bg-white w-full max-w-md rounded-[2.5rem] shadow-2xl overflow-hidden border border-sage-50/50">
+        <div class="p-10">
+            <div class="text-center mb-10">
+                <div
+                    class="w-16 h-16 bg-sage-500 rounded-2xl flex items-center justify-center text-white mx-auto mb-6 shadow-xl shadow-sage-500/30">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                    </svg>
+                </div>
+                <h2 class="font-serif text-3xl font-bold text-sage-900">Selamat Datang</h2>
+                <p class="text-slate-500 mt-2">Silakan login untuk mengakses Admin.</p>
+            </div>
+
+            <form action="/login" method="POST" class="space-y-6">
+                <% if (typeof error !=='undefined' ) { %>
+                    <div
+                        class="bg-red-50 text-red-600 px-4 py-3 rounded-xl text-sm font-bold text-center border border-red-100">
+                        <%= error %>
+                    </div>
+                    <% } %>
+
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase text-sage-500 ml-2">Username</label>
+                            <input type="text" name="username"
+                                class="w-full bg-sage-50 border-transparent focus:border-sage-500 focus:bg-white focus:ring-0 rounded-2xl px-5 py-3.5 transition-all outline-none font-bold text-sage-900 placeholder-sage-300"
+                                placeholder="admin">
+                        </div>
+
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold uppercase text-sage-500 ml-2">Password</label>
+                            <input type="password" name="password"
+                                class="w-full bg-sage-50 border-transparent focus:border-sage-500 focus:bg-white focus:ring-0 rounded-2xl px-5 py-3.5 transition-all outline-none font-bold text-sage-900 placeholder-sage-300"
+                                placeholder="admin123">
+                        </div>
+
+                        <button type="submit"
+                            class="w-full bg-sage-800 hover:bg-sage-900 text-white font-bold py-4 rounded-2xl shadow-lg shadow-sage-800/30 transition-transform active:scale-[0.98] mt-4">
+                            Masuk Dashboard
+                        </button>
+            </form>
+
+            <p class="text-center text-xs text-slate-400 mt-8">Estetika Home System v1.0</p>
+        </div>
+    </div>
+
+</body>
+
+</html>
